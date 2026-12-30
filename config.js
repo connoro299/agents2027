@@ -17,12 +17,44 @@ const PANELS = [
   "ask": [
    "Will any company still have a human support team in 2030?",
    "When customers send their own agents, does your brand still matter?",
-   "What happens when customers like the agent more than your team?"
+   "Should you have to tell customers they’re talking to an agent?"
+  ],
+  "sides": [
+   [
+    [
+     "No",
+     "Agents answer faster, at any hour, for less."
+    ],
+    [
+     "Yes",
+     "When it really matters, people want a person."
+    ]
+   ],
+   [
+    [
+     "No",
+     "An agent compares price, speed and terms. It doesn’t care about your logo."
+    ],
+    [
+     "Yes",
+     "The person still tells the agent who they trust."
+    ]
+   ],
+   [
+    [
+     "Always",
+     "Say it before anything else, or lose their trust."
+    ],
+    [
+     "Only if they ask",
+     "If the problem gets solved, most people won’t care."
+    ]
+   ]
   ],
   "push": [
    "If yes, what do those people do all day?",
    "What wins an agent over: price, speed or loyalty?",
-   "Do you tell them it’s an agent, or wait until they ask?"
+   "What happens when they like the agent more than your team?"
   ],
   "reveal": "2027-01-12",
   "seats": [
@@ -48,12 +80,44 @@ const PANELS = [
   "host": "connor",
   "ask": [
    "In five years, will we open apps or just text an agent?",
-   "When your agent calls my agent, why would they speak English?",
+   "Does the phone call survive once agents call each other?",
    "Should an agent sound so human that nobody can tell?"
+  ],
+  "sides": [
+   [
+    [
+     "Text",
+     "One conversation replaces the whole home screen."
+    ],
+    [
+     "Apps",
+     "People want to see and touch what they’re choosing."
+    ]
+   ],
+   [
+    [
+     "No",
+     "Two agents don’t need to talk out loud."
+    ],
+    [
+     "Yes",
+     "A voice is still how people decide who to trust."
+    ]
+   ],
+   [
+    [
+     "Yes",
+     "A better voice is a better service."
+    ],
+    [
+     "No",
+     "Once people can’t tell, they stop picking up."
+    ]
+   ]
   ],
   "push": [
    "Name one app on your phone that doesn’t survive.",
-   "Does the phone call survive at all?",
+   "When your agent calls my agent, why would they speak English?",
    "Would you want your parents to get that call?"
   ],
   "reveal": "2027-01-14",
@@ -80,13 +144,45 @@ const PANELS = [
   "host": "martin",
   "ask": [
    "Would you give your agent $10,000 and go to sleep?",
-   "When agents do the shopping, what happens to ads?",
+   "Do ads die when agents do the shopping?",
    "Should an AI agent have its own bank account?"
+  ],
+  "sides": [
+   [
+    [
+     "Yes",
+     "Set the limits and let it work."
+    ],
+    [
+     "No",
+     "One bad purchase costs more than all the time it saved."
+    ]
+   ],
+   [
+    [
+     "Yes",
+     "You can’t tempt something that only compares."
+    ],
+    [
+     "No",
+     "Companies will pay to be the agent’s first pick."
+    ]
+   ],
+   [
+    [
+     "Yes",
+     "If it earns and spends, give it an account with limits."
+    ],
+    [
+     "No",
+     "If nobody can take it to court, it shouldn’t hold money."
+    ]
+   ]
   ],
   "push": [
    "What would it have to do first to earn that?",
-   "How do you sell to something that never gets bored or tempted?",
-   "If it runs up a debt, who goes to court?"
+   "How do you sell to something that never gets bored?",
+   "If it runs up a debt, who pays?"
   ],
   "reveal": "2027-01-19",
   "seats": [
@@ -108,13 +204,45 @@ const PANELS = [
   "host": "nizar",
   "ask": [
    "Is this the last generation of websites built for people?",
-   "When most visitors are agents, who pays for the web?",
+   "Should agents pay to read a website?",
    "Should a website be allowed to block your agent?"
+  ],
+  "sides": [
+   [
+    [
+     "Yes",
+     "Agents will take the information and skip the page."
+    ],
+    [
+     "No",
+     "People will always want to look around for themselves."
+    ]
+   ],
+   [
+    [
+     "Yes",
+     "Agents don’t look at ads, so someone has to pay."
+    ],
+    [
+     "No",
+     "Charging to read is the end of the open web."
+    ]
+   ],
+   [
+    [
+     "Yes",
+     "My site, my rules."
+    ],
+    [
+     "No",
+     "It’s acting for me, so you’re blocking me."
+    ]
+   ]
   ],
   "push": [
    "What is a homepage for when nobody looks at it?",
-   "Should agents pay to read, and who sets the price?",
-   "It’s acting for you. Is that the same as blocking you?"
+   "Who sets the price, and who gets the money?",
+   "What if it’s your competitor’s agent?"
   ],
   "reveal": "2027-01-21",
   "seats": [
@@ -143,8 +271,40 @@ const PANELS = [
    "Would you let an agent remember everything you’ve ever said?",
    "Is memory the only moat left in AI?"
   ],
+  "sides": [
+   [
+    [
+     "You do",
+     "It’s your experience, in a new form."
+    ],
+    [
+     "The company does",
+     "It learned on company time, from company data."
+    ]
+   ],
+   [
+    [
+     "Yes",
+     "If it forgets, you have to train it again every morning."
+    ],
+    [
+     "No",
+     "Anything it remembers can leak."
+    ]
+   ],
+   [
+    [
+     "Yes",
+     "You can switch models in an afternoon. You can’t switch what it knows about you."
+    ],
+    [
+     "No",
+     "Memory can be copied. Customers can’t."
+    ]
+   ]
+  ],
   "push": [
-   "It learned everything from you, on company time. Does it leave with you?",
+   "What if your next job is at a competitor?",
    "What would you delete first?",
    "If every model gets equally good, what else is there to own?"
   ],
@@ -171,12 +331,44 @@ const PANELS = [
   "ask": [
    "Would you let agents run your company for a week while you’re offline?",
    "Can you trust one agent to test another?",
-   "What does the first big agent disaster look like?"
+   "Will it take a disaster before companies take agent safety seriously?"
+  ],
+  "sides": [
+   [
+    [
+     "Yes",
+     "If you can’t, you haven’t set them up properly."
+    ],
+    [
+     "No",
+     "It only takes one wrong email."
+    ]
+   ],
+   [
+    [
+     "Yes",
+     "Only an agent can check a million answers."
+    ],
+    [
+     "No",
+     "They’ll make the same mistakes and agree with each other."
+    ]
+   ],
+   [
+    [
+     "Yes",
+     "Nobody reads the safety page until something breaks."
+    ],
+    [
+     "No",
+     "One bad mistake can end a company, so the good ones already do."
+    ]
+   ]
   ],
   "push": [
    "What’s the one thing you’d lock before you left?",
    "If they’re both wrong in the same way, who catches it?",
-   "What rules show up the week after?"
+   "What does the first big agent disaster look like?"
   ],
   "reveal": "2027-01-28",
   "seats": [
