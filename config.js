@@ -13,7 +13,7 @@ const PANELS = [
   "len": 30,
   "title": "Agents and customers",
   "text": "Companies already use agents to answer customers, sell to them and walk them through forms. What works, what customers think of it, and when a person should step in.",
-  "host": "",
+  "host": "michael",
   "ask": [
    "Which conversations should an agent never handle?",
    "How do customers react when they learn it’s an agent?",
@@ -40,7 +40,7 @@ const PANELS = [
   "len": 30,
   "title": "Voice, text and phone",
   "text": "More agents now pick up the phone and reply by text. How to make them sound right, answer fast and know when to stop talking.",
-  "host": "",
+  "host": "connor",
   "ask": [
    "What makes a caller hang up on an agent?",
    "When is a text better than a call?",
@@ -67,7 +67,7 @@ const PANELS = [
   "len": 30,
   "title": "Agents that pay",
   "text": "Agents can now book, buy and send money. Who sets the limits, who is responsible when it goes wrong, and what shops need to change.",
-  "host": "",
+  "host": "martin",
   "ask": [
    "How much should an agent be allowed to spend?",
    "Who pays when it buys the wrong thing?",
@@ -90,7 +90,7 @@ const PANELS = [
   "len": 30,
   "title": "Agents on the web",
   "text": "Most websites were built for people. How agents browse, sign in and finish a job on them, and what the web looks like when they do.",
-  "host": "",
+  "host": "nizar",
   "ask": [
    "Where do agents still get stuck?",
    "Should a website let agents in?",
@@ -117,7 +117,7 @@ const PANELS = [
   "len": 30,
   "title": "Memory and context",
   "text": "A good agent remembers the customer and knows the company. What it should keep, what it should forget, and how to stop it getting facts wrong.",
-  "host": "",
+  "host": "adam",
   "ask": [
    "What should an agent remember about a customer?",
    "How do you fix a wrong memory?",
@@ -142,7 +142,7 @@ const PANELS = [
   "len": 30,
   "title": "Safety and testing",
   "text": "How to test an agent before customers meet it, limit what it can do, and notice when something changes.",
-  "host": "",
+  "host": "nizar",
   "ask": [
    "How do you test something that answers differently every time?",
    "What should need a person’s approval?",
