@@ -15,46 +15,9 @@ const PANELS = [
   "text": "Companies already use agents to answer customers, sell to them and walk them through forms. What works, what customers think of it, and when a person should step in.",
   "host": "michael",
   "ask": [
-   "Will any company still have a human support team in 2030?",
-   "When customers send their own agents, does your brand still matter?",
-   "Should you have to tell customers they’re talking to an agent?"
-  ],
-  "sides": [
-   [
-    [
-     "No",
-     "Agents answer faster, at any hour, for less."
-    ],
-    [
-     "Yes",
-     "When it really matters, people want a person."
-    ]
-   ],
-   [
-    [
-     "No",
-     "An agent compares price, speed and terms. It doesn’t care about your logo."
-    ],
-    [
-     "Yes",
-     "The person still tells the agent who they trust."
-    ]
-   ],
-   [
-    [
-     "Always",
-     "Say it before anything else, or lose their trust."
-    ],
-    [
-     "Only if they ask",
-     "If the problem gets solved, most people won’t care."
-    ]
-   ]
-  ],
-  "push": [
-   "If yes, what do those people do all day?",
-   "What wins an agent over: price, speed or loyalty?",
-   "What happens when they like the agent more than your team?"
+   "Do the AI labs win customer support, or do startups?",
+   "Should you charge per seat, per conversation or per outcome?",
+   "What percent of support can agents handle today, and where does it stop?"
   ],
   "reveal": "2027-01-12",
   "seats": [
@@ -79,46 +42,9 @@ const PANELS = [
   "text": "More agents now pick up the phone and reply by text. How to make them sound right, answer fast and know when to stop talking.",
   "host": "connor",
   "ask": [
-   "In five years, will we open apps or just text an agent?",
-   "Does the phone call survive once agents call each other?",
-   "Should an agent sound so human that nobody can tell?"
-  ],
-  "sides": [
-   [
-    [
-     "Text",
-     "One conversation replaces the whole home screen."
-    ],
-    [
-     "Apps",
-     "People want to see and touch what they’re choosing."
-    ]
-   ],
-   [
-    [
-     "No",
-     "Two agents don’t need to talk out loud."
-    ],
-    [
-     "Yes",
-     "A voice is still how people decide who to trust."
-    ]
-   ],
-   [
-    [
-     "Yes",
-     "A better voice is a better service."
-    ],
-    [
-     "No",
-     "Once people can’t tell, they stop picking up."
-    ]
-   ]
-  ],
-  "push": [
-   "Name one app on your phone that doesn’t survive.",
-   "When your agent calls my agent, why would they speak English?",
-   "Would you want your parents to get that call?"
+   "Will people mostly talk to agents or text them?",
+   "Speech-to-speech models or a separate model for each step: which wins?",
+   "Is voice AI already a commodity?"
   ],
   "reveal": "2027-01-14",
   "seats": [
@@ -143,46 +69,9 @@ const PANELS = [
   "text": "Agents can now book, buy and send money. Who sets the limits, who is responsible when it goes wrong, and what shops need to change.",
   "host": "martin",
   "ask": [
-   "Would you give your agent $10,000 and go to sleep?",
-   "Do ads die when agents do the shopping?",
-   "Should an AI agent have its own bank account?"
-  ],
-  "sides": [
-   [
-    [
-     "Yes",
-     "Set the limits and let it work."
-    ],
-    [
-     "No",
-     "One bad purchase costs more than all the time it saved."
-    ]
-   ],
-   [
-    [
-     "Yes",
-     "You can’t tempt something that only compares."
-    ],
-    [
-     "No",
-     "Companies will pay to be the agent’s first pick."
-    ]
-   ],
-   [
-    [
-     "Yes",
-     "If it earns and spends, give it an account with limits."
-    ],
-    [
-     "No",
-     "If nobody can take it to court, it shouldn’t hold money."
-    ]
-   ]
-  ],
-  "push": [
-   "What would it have to do first to earn that?",
-   "How do you sell to something that never gets bored?",
-   "If it runs up a debt, who pays?"
+   "Will agents pay with cards or stablecoins?",
+   "When an agent buys the wrong thing, who’s liable: the user, the store or the company that built it?",
+   "Are people really buying through agents yet, or is it still demos?"
   ],
   "reveal": "2027-01-19",
   "seats": [
@@ -203,46 +92,9 @@ const PANELS = [
   "text": "Most websites were built for people. How agents browse, sign in and finish a job on them, and what the web looks like when they do.",
   "host": "nizar",
   "ask": [
-   "Is this the last generation of websites built for people?",
-   "Should agents pay to read a website?",
-   "Should a website be allowed to block your agent?"
-  ],
-  "sides": [
-   [
-    [
-     "Yes",
-     "Agents will take the information and skip the page."
-    ],
-    [
-     "No",
-     "People will always want to look around for themselves."
-    ]
-   ],
-   [
-    [
-     "Yes",
-     "Agents don’t look at ads, so someone has to pay."
-    ],
-    [
-     "No",
-     "Charging to read is the end of the open web."
-    ]
-   ],
-   [
-    [
-     "Yes",
-     "My site, my rules."
-    ],
-    [
-     "No",
-     "It’s acting for me, so you’re blocking me."
-    ]
-   ]
-  ],
-  "push": [
-   "What is a homepage for when nobody looks at it?",
-   "Who sets the price, and who gets the money?",
-   "What if it’s your competitor’s agent?"
+   "Browsers or APIs: how will agents use the web in three years?",
+   "Should websites block agents, charge them or let them in?",
+   "Can a startup win here if OpenAI and Google build their own?"
   ],
   "reveal": "2027-01-21",
   "seats": [
@@ -267,46 +119,9 @@ const PANELS = [
   "text": "A good agent remembers the customer and knows the company. What it should keep, what it should forget, and how to stop it getting facts wrong.",
   "host": "adam",
   "ask": [
-   "When you quit your job, who keeps your agent?",
-   "Would you let an agent remember everything you’ve ever said?",
-   "Is memory the only moat left in AI?"
-  ],
-  "sides": [
-   [
-    [
-     "You do",
-     "It’s your experience, in a new form."
-    ],
-    [
-     "The company does",
-     "It learned on company time, from company data."
-    ]
-   ],
-   [
-    [
-     "Yes",
-     "If it forgets, you have to train it again every morning."
-    ],
-    [
-     "No",
-     "Anything it remembers can leak."
-    ]
-   ],
-   [
-    [
-     "Yes",
-     "You can switch models in an afternoon. You can’t switch what it knows about you."
-    ],
-    [
-     "No",
-     "Memory can be copied. Customers can’t."
-    ]
-   ]
-  ],
-  "push": [
-   "What if your next job is at a competitor?",
-   "What would you delete first?",
-   "If every model gets equally good, what else is there to own?"
+   "Do bigger context windows kill the memory layer?",
+   "Vector databases, graphs or plain files: what works in production?",
+   "Who should own an agent’s memory: the user, the company or the model provider?"
   ],
   "reveal": "2027-01-26",
   "seats": [
@@ -329,46 +144,9 @@ const PANELS = [
   "text": "How to test an agent before customers meet it, limit what it can do, and notice when something changes.",
   "host": "nizar",
   "ask": [
-   "Would you let agents run your company for a week while you’re offline?",
-   "Can you trust one agent to test another?",
-   "Will it take a disaster before companies take agent safety seriously?"
-  ],
-  "sides": [
-   [
-    [
-     "Yes",
-     "If you can’t, you haven’t set them up properly."
-    ],
-    [
-     "No",
-     "It only takes one wrong email."
-    ]
-   ],
-   [
-    [
-     "Yes",
-     "Only an agent can check a million answers."
-    ],
-    [
-     "No",
-     "They’ll make the same mistakes and agree with each other."
-    ]
-   ],
-   [
-    [
-     "Yes",
-     "Nobody reads the safety page until something breaks."
-    ],
-    [
-     "No",
-     "One bad mistake can end a company, so the good ones already do."
-    ]
-   ]
-  ],
-  "push": [
-   "What’s the one thing you’d lock before you left?",
-   "If they’re both wrong in the same way, who catches it?",
-   "What does the first big agent disaster look like?"
+   "Do the best teams write evals, or ship and watch production?",
+   "Can you trust one model to grade another?",
+   "How much should an agent do without a person approving it?"
   ],
   "reveal": "2027-01-28",
   "seats": [
