@@ -15,9 +15,14 @@ const PANELS = [
   "text": "Companies already use agents to answer customers, sell to them and walk them through forms. What works, what customers think of it, and when a person should step in.",
   "host": "michael",
   "ask": [
-   "Which conversations should an agent never handle?",
-   "How do customers react when they learn it’s an agent?",
-   "What do you measure to know it’s working?"
+   "Will any company still have a human support team in 2030?",
+   "When customers send their own agents, does your brand still matter?",
+   "What happens when customers like the agent more than your team?"
+  ],
+  "push": [
+   "If yes, what do those people do all day?",
+   "What wins an agent over: price, speed or loyalty?",
+   "Do you tell them it’s an agent, or wait until they ask?"
   ],
   "reveal": "2027-01-12",
   "seats": [
@@ -42,9 +47,14 @@ const PANELS = [
   "text": "More agents now pick up the phone and reply by text. How to make them sound right, answer fast and know when to stop talking.",
   "host": "connor",
   "ask": [
-   "What makes a caller hang up on an agent?",
-   "When is a text better than a call?",
-   "How do you hand a live call to a person?"
+   "In five years, will we open apps or just text an agent?",
+   "When your agent calls my agent, why would they speak English?",
+   "Should an agent sound so human that nobody can tell?"
+  ],
+  "push": [
+   "Name one app on your phone that doesn’t survive.",
+   "Does the phone call survive at all?",
+   "Would you want your parents to get that call?"
   ],
   "reveal": "2027-01-14",
   "seats": [
@@ -69,9 +79,14 @@ const PANELS = [
   "text": "Agents can now book, buy and send money. Who sets the limits, who is responsible when it goes wrong, and what shops need to change.",
   "host": "martin",
   "ask": [
-   "How much should an agent be allowed to spend?",
-   "Who pays when it buys the wrong thing?",
-   "What does a shop need to change to sell to agents?"
+   "Would you give your agent $10,000 and go to sleep?",
+   "When agents do the shopping, what happens to ads?",
+   "Should an AI agent have its own bank account?"
+  ],
+  "push": [
+   "What would it have to do first to earn that?",
+   "How do you sell to something that never gets bored or tempted?",
+   "If it runs up a debt, who goes to court?"
   ],
   "reveal": "2027-01-19",
   "seats": [
@@ -92,9 +107,14 @@ const PANELS = [
   "text": "Most websites were built for people. How agents browse, sign in and finish a job on them, and what the web looks like when they do.",
   "host": "nizar",
   "ask": [
-   "Where do agents still get stuck?",
-   "Should a website let agents in?",
-   "How does an agent sign in safely?"
+   "Is this the last generation of websites built for people?",
+   "When most visitors are agents, who pays for the web?",
+   "Should a website be allowed to block your agent?"
+  ],
+  "push": [
+   "What is a homepage for when nobody looks at it?",
+   "Should agents pay to read, and who sets the price?",
+   "It’s acting for you. Is that the same as blocking you?"
   ],
   "reveal": "2027-01-21",
   "seats": [
@@ -119,9 +139,14 @@ const PANELS = [
   "text": "A good agent remembers the customer and knows the company. What it should keep, what it should forget, and how to stop it getting facts wrong.",
   "host": "adam",
   "ask": [
-   "What should an agent remember about a customer?",
-   "How do you fix a wrong memory?",
-   "Who can see what it remembers?"
+   "When you quit your job, who keeps your agent?",
+   "Would you let an agent remember everything you’ve ever said?",
+   "Is memory the only moat left in AI?"
+  ],
+  "push": [
+   "It learned everything from you, on company time. Does it leave with you?",
+   "What would you delete first?",
+   "If every model gets equally good, what else is there to own?"
   ],
   "reveal": "2027-01-26",
   "seats": [
@@ -144,9 +169,14 @@ const PANELS = [
   "text": "How to test an agent before customers meet it, limit what it can do, and notice when something changes.",
   "host": "nizar",
   "ask": [
-   "How do you test something that answers differently every time?",
-   "What should need a person’s approval?",
-   "What do you do in the first hour after a mistake?"
+   "Would you let agents run your company for a week while you’re offline?",
+   "Can you trust one agent to test another?",
+   "What does the first big agent disaster look like?"
+  ],
+  "push": [
+   "What’s the one thing you’d lock before you left?",
+   "If they’re both wrong in the same way, who catches it?",
+   "What rules show up the week after?"
   ],
   "reveal": "2027-01-28",
   "seats": [
