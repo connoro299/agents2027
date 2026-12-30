@@ -15,9 +15,9 @@ const PANELS = [
   "text": "Companies already use agents to answer customers, sell to them and walk them through forms. What works, what customers think of it, and when a person should step in.",
   "host": "michael",
   "ask": [
-   "Do the AI labs win customer support, or do startups?",
-   "Should you charge per seat, per conversation or per outcome?",
-   "What percent of support can agents handle today, and where does it stop?"
+   "Who owns customer support by 2030: the AI labs or startups?",
+   "Is per-seat pricing dead?",
+   "Which support jobs are gone in three years, and which ones pay more?"
   ],
   "reveal": "2027-01-12",
   "seats": [
@@ -42,9 +42,9 @@ const PANELS = [
   "text": "More agents now pick up the phone and reply by text. How to make them sound right, answer fast and know when to stop talking.",
   "host": "connor",
   "ask": [
-   "Will people mostly talk to agents or text them?",
-   "Speech-to-speech models or a separate model for each step: which wins?",
-   "Is voice AI already a commodity?"
+   "In five years, do we talk to agents or text them?",
+   "Does voice AI end up a commodity?",
+   "Will anyone still care if they’re talking to an AI?"
   ],
   "reveal": "2027-01-14",
   "seats": [
@@ -69,9 +69,9 @@ const PANELS = [
   "text": "Agents can now book, buy and send money. Who sets the limits, who is responsible when it goes wrong, and what shops need to change.",
   "host": "martin",
   "ask": [
-   "Will agents pay with cards or stablecoins?",
-   "When an agent buys the wrong thing, who’s liable: the user, the store or the company that built it?",
-   "Are people really buying through agents yet, or is it still demos?"
+   "Will agents run on stablecoins, or is that crypto looking for a use?",
+   "What year do agents buy more online than people do?",
+   "When an agent buys the wrong thing, who should pay for it?"
   ],
   "reveal": "2027-01-19",
   "seats": [
@@ -92,9 +92,9 @@ const PANELS = [
   "text": "Most websites were built for people. How agents browse, sign in and finish a job on them, and what the web looks like when they do.",
   "host": "nizar",
   "ask": [
-   "Browsers or APIs: how will agents use the web in three years?",
-   "Should websites block agents, charge them or let them in?",
-   "Can a startup win here if OpenAI and Google build their own?"
+   "Are browser agents the future or a dead end?",
+   "Does the open web survive agents?",
+   "Who wins the agent people use every day: OpenAI, Google, Apple or a startup?"
   ],
   "reveal": "2027-01-21",
   "seats": [
@@ -119,9 +119,9 @@ const PANELS = [
   "text": "A good agent remembers the customer and knows the company. What it should keep, what it should forget, and how to stop it getting facts wrong.",
   "host": "adam",
   "ask": [
-   "Do bigger context windows kill the memory layer?",
-   "Vector databases, graphs or plain files: what works in production?",
-   "Who should own an agent’s memory: the user, the company or the model provider?"
+   "Is RAG dead?",
+   "Does memory become a big company or just a feature?",
+   "In five years, who owns your agent’s memory: you, your employer or the model provider?"
   ],
   "reveal": "2027-01-26",
   "seats": [
@@ -144,9 +144,9 @@ const PANELS = [
   "text": "How to test an agent before customers meet it, limit what it can do, and notice when something changes.",
   "host": "nizar",
   "ask": [
-   "Do the best teams write evals, or ship and watch production?",
-   "Can you trust one model to grade another?",
-   "How much should an agent do without a person approving it?"
+   "Do better models make evals pointless?",
+   "What year do agents stop needing a person to approve their work?",
+   "Who fixes agent safety: the labs, startups or regulators?"
   ],
   "reveal": "2027-01-28",
   "seats": [
