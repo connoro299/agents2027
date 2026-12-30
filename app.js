@@ -12,7 +12,7 @@ const at = (m, tz) => fmt({ hour: "numeric", minute: "2-digit" }, new Date(+star
 const LONG = fmt({ weekday: "long", month: "long", day: "numeric" }), SHORT = fmt({ month: "long", day: "numeric" }), onDay = (s, o) => fmt(o, new Date(s + "T17:00:00Z"));
 $$("[data-date]").forEach((e) => (e.textContent = LONG)); $("[data-hours]").textContent = `${at(0).replace(":00", "")} to ${at(EVENT.minutes).replace(":00", "")}`;
 if (at(0, here) !== at(0)) $("#local").textContent = ` Starts at ${at(0, here)} where you are.`;
-const BACK = { yc: ['<svg aria-hidden="true"><use href="#yc"/></svg>', "YC-backed"], a16z: ["", "a16z-backed"] };
+const BACK = { yc: ['<svg aria-hidden="true"><use href="#yc"/></svg>', "<span>YC-backed</span>"], a16z: ["", "<span>a16z-backed</span>"] };
 const seat = (s) => s.name
   ? `<li class="seat"><span class="face">${s.photo ? `<img src="${esc(s.photo)}" alt="">` : "<i></i>"}</span><b>${esc(s.name)}</b><small>${esc([s.role, s.co].filter(Boolean).join(", "))}</small></li>`
   : (() => { const b = (EVENT.draft || EVENT.labels || s.ok) && BACK[s.b]; return `<li class="seat"><span class="face"><i></i></span><b class="blur" aria-hidden="true">Company name</b><small>${b ? b.join("") : "To be announced"}</small></li>`; })();
