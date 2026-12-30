@@ -316,14 +316,14 @@ const LOGOS = [
 const TEAM = [
  [
   "Nizar Abi Zaher",
-  "Co-founder, YC Spring 2025",
+  "CEO, Orchid",
   "nizar",
   "Former Cal.com engineer. Turned down an acquisition offer to join Y Combinator.",
   "nizzyabi"
  ],
  [
   "Adam Wazzan",
-  "Co-founder, YC Spring 2025",
+  "Co-founder & CTO, Orchid",
   "adam",
   "Senior engineer. Built at Gala Games, a platform with 50,000+ people online at once.",
   "ajxb"
