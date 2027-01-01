@@ -4,6 +4,7 @@ const EVENT = {
  "start": "2027-02-10T12:00:00-05:00",
  "minutes": 270,
  "url": "https://agents2027.com/",
+ "luma": "https://luma.com/g085ep12",
  "signupUrl": "https://script.google.com/macros/s/AKfycbwiQXaTOq1tyHBP-MZFCE0sTE8wP5sxpErFoazuoi3R_OUfiXC7hoalJVocoR3oEdTQlw/exec",
  "labels": true
 };
@@ -221,7 +222,7 @@ const TIERS = [
 const FAQ = [
  [
   "Is it free?",
-  "Yes. Every ticket is free, including team tickets."
+  "Yes. Every ticket is free."
  ],
  [
   "Where does it happen?",
@@ -241,7 +242,7 @@ const FAQ = [
  ],
  [
   "Can I bring my team?",
-  "Yes. Choose how many tickets you need, and we’ll give you a link to send them."
+  "Yes. Send them the Luma page, and each person registers for free."
  ],
  [
   "How do I speak?",

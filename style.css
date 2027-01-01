@@ -100,3 +100,5 @@ dialog{margin:auto;width:min(480px,calc(100vw - 24px));max-height:calc(100dvh - 
 .panel>.led{display:grid;grid-template-columns:44px 1fr;gap:1px 12px;align-items:center;margin-top:24px}.led img{grid-row:span 2;width:44px;height:44px;border-radius:50%;object-fit:cover}.led b{align-self:end;font-weight:500;font-size:16px;line-height:1.25;color:var(--ink)}.led small{align-self:start;font-size:14px;color:var(--mute)}
 .team-list .leads{grid-column:2;margin-top:6px;font-size:15px}.leads a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 [data-date]{white-space:nowrap}
+
+.reg{margin-top:26px}#form{margin-top:44px;padding-top:30px;border-top:1px solid var(--line)}#form>p{margin-top:6px;color:var(--mute)}#form .acts{margin-top:20px}

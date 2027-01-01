@@ -79,7 +79,7 @@ const draw = (y) => {
   const inP = y + 40 > prog.offsetTop && y + 40 < prog.offsetTop + prog.offsetHeight, inA = y + 40 > am.offsetTop && y + 40 < am.offsetTop + am.offsetHeight, scenic = y + 40 < prog.offsetTop || inP || inA;
   nav.classList.toggle("pale", !scenic || (inP && narrow.matches));
   const tk = $("#ticket"), seen = y + h > tk.offsetTop + 160 && y < tk.offsetTop + tk.offsetHeight - 120;
-  document.body.classList.toggle("floating", y > fly.offsetTop + fly.offsetHeight - h * 1.1 && y + h < am.offsetTop + h * .3 && !seen && $("#done").hidden);
+  document.body.classList.toggle("floating", y > fly.offsetTop + fly.offsetHeight - h * 1.1 && y + h < am.offsetTop + h * .3 && !seen);
 };
 let now = scrollY, raf = 0;
 const tick = () => { const g = scrollY - now; now = Math.abs(g) < .4 || Math.abs(g) > geo.h * 2 ? scrollY : now + g * .16; draw(now); raf = now === scrollY ? 0 : requestAnimationFrame(tick); };
@@ -110,33 +110,21 @@ const file = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g
 const base = () => EVENT.url || location.origin + location.pathname, link = (o) => { const p = new URLSearchParams(o).toString(); return base() + (p ? "?" + p : ""); };
 const xUrl = (text) => "https://x.com/intent/post?" + new URLSearchParams({ text }), liUrl = (url) => "https://www.linkedin.com/sharing/share-offsite/?" + new URLSearchParams({ url });
 $$("[data-copy]").forEach((b) => b.addEventListener("click", async () => { const t = $("#" + b.dataset.copy), was = b.textContent; try { await navigator.clipboard.writeText(t.value); b.textContent = "Copied"; } catch { t.focus(); t.select(); b.textContent = "Press Cmd C"; } setTimeout(() => (b.textContent = was), 1800); }));
-const form = $("#form"), done = $("#done"), tImg = $("#tImg"), LIGHTS = [["Night", 0], ["First light", .5], ["Morning", 1]]; let lit = 0, seats = 1, holder = null;
-const who = () => holder || { first: form.first.value.trim(), last: form.last.value.trim(), site: form.site.value.trim() };
+const form = $("#form"), tImg = $("#tImg"), LIGHTS = [["Night", 0], ["First light", .5], ["Morning", 1]]; let lit = 0;
+const who = () => ({ first: form.first.value.trim(), last: form.last.value.trim(), site: form.site.value.trim() });
 const drawTicket = () => { const w = who(), n = [w.first, w.last].filter(Boolean).join(" ") || "Your name"; put(tImg, card({ d: LIGHTS[lit][1], big: n, sub: w.site || "Your company" }), `${file(full)}-${file(n)}.jpg`); tImg.alt = `Ticket for ${n}`; };
 let wait = 0; const later = (fn) => { clearTimeout(wait); wait = setTimeout(fn, 140); };
 ["first", "last", "site"].forEach((n) => form[n].addEventListener("input", () => later(drawTicket)));
 $("#light").innerHTML = LIGHTS.map(([t], i) => `<button aria-pressed="${!i}" data-l="${i}">${t}</button>`).join("");
 $("#light").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; lit = +b.dataset.l; $$("#light button").forEach((x) => x.setAttribute("aria-pressed", x === b)); drawTicket(); });
-const setSeats = (n) => { seats = clamp(n, 1, 50); $("#seats").textContent = seats; $("#seatNote").textContent = seats === 1 ? "Just me" : `You and ${seats - 1} more`; $("#send").textContent = seats === 1 ? "Get my ticket" : `Get ${seats} tickets`; };
-$$("[data-s]").forEach((b) => b.addEventListener("click", () => setSeats(seats + +b.dataset.s)));
 const check = (f, err) => {
   const fs = [...f.elements].filter((x) => x.name && x.willValidate), bad = fs.filter((x) => !x.checkValidity() || !x.value.trim()); fs.forEach((x) => x.setAttribute("aria-invalid", bad.includes(x)));
   err.textContent = !bad.length ? "" : bad[0].type === "email" && bad[0].value ? "That email doesn’t look right." : "Fill in the fields marked in red."; bad[0]?.focus(); return !bad.length;
 };
 const post = async (data) => { if (EVENT.draft) return; const r = await fetch(EVENT.signupUrl, { method: "POST", headers: { "content-type": "text/plain;charset=utf-8" }, body: JSON.stringify({ partner, ...data }) }); if (!r.ok || (await r.json()).ok !== true) throw 0; };
-form.addEventListener("submit", async (e) => {
-  e.preventDefault(); const err = $("#err"), btn = $("#send"); if (!check(form, err)) return;
-  const d = Object.fromEntries(new FormData(form)); for (const k in d) d[k] = d[k].trim(); btn.disabled = true; btn.textContent = "Saving";
-  try { await post({ first: `${d.first} ${d.last}`, email: d.email, site: d.site, finish: seats === 1 ? "1 ticket" : `${seats} tickets`, page: full }); }
-  catch { err.textContent = "That didn’t go through. Try again in a moment."; return; } finally { btn.disabled = false; setSeats(seats); }
-  holder = d; drawTicket(); const url = link({}), text = `I’m going to ${full} on ${SHORT}. It’s a free online conference about AI agents.`;
-  $("#dh").textContent = `You’re in, ${d.first}.`; $("#dl").textContent = EVENT.draft ? "This is a draft, so nothing was saved." : seats === 1 ? "Your ticket is saved." : `Your ${seats} tickets are saved.`;
-  $("#team").hidden = seats === 1; $("#teamUrl").value = link({ team: d.site }) + "#ticket"; $("#shX").href = xUrl(`${text} ${url}`); $("#shL").href = liUrl(url);
-  const end = new Date(+start + EVENT.minutes * 6e4), z = (t) => t.toISOString().replace(/[-:]|\.\d{3}/g, ""), details = `Live online. ${url}`;
-  $("#gcal").href = "https://calendar.google.com/calendar/render?" + new URLSearchParams({ action: "TEMPLATE", text: full, dates: `${z(start)}/${z(end)}`, details });
-  $("#ocal").href = "https://outlook.live.com/calendar/0/deeplink/compose?" + new URLSearchParams({ path: "/calendar/action/compose", rru: "addevent", subject: full, startdt: start.toISOString(), enddt: end.toISOString(), body: details });
-  form.hidden = true; done.hidden = false; $("#dh").focus({ preventScroll: true }); $("#ticket").scrollIntoView({ block: "start" });
-});
+form.addEventListener("submit", (e) => e.preventDefault());
+$("#shX").href = xUrl(`I’m going to ${full} on ${SHORT}. It’s a free online conference about AI agents. ${link({})}`); $("#shL").href = liUrl(link({}));
+$$("[data-luma]").forEach((a) => (a.href = EVENT.luma + "?" + new URLSearchParams({ utm_source: partner ? file(partner) : "agents2027.com" })));
 $("#dlT").addEventListener("click", () => save(tImg));
 const tilt = $("#tilt"); if (!calm && matchMedia("(hover: hover)").matches) { const box = $(".ticket"); box.addEventListener("pointermove", (e) => { const r = tilt.getBoundingClientRect(), x = clamp((e.clientX - r.left) / r.width - .5, -.8, .8), y = clamp((e.clientY - r.top) / r.height - .5, -.8, .8); tilt.style.setProperty("--ry", x * 14 + "deg"); tilt.style.setProperty("--rx", -y * 10 + "deg"); }); box.addEventListener("pointerleave", () => { tilt.style.removeProperty("--ry"); tilt.style.removeProperty("--rx"); }); }
 if (partner) { form.site.value = team; $("#from").textContent = team ? `Your ${team} ticket is waiting.` : `${from} invited you.`; $("#from").hidden = false; if (team) $("#th").textContent = `Get your ${team} ticket`; }
@@ -160,8 +148,8 @@ $$("[data-ask]").forEach((b) => b.addEventListener("click", () => {
 }));
 $("[data-close]").addEventListener("click", () => dlg.close()); dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
 af.addEventListener("submit", async (e) => { e.preventDefault(); const err = $("#aerr"), b = $(".dark", af); if (!check(af, err)) return; b.disabled = true; try { await post({ ...Object.fromEntries(new FormData(af)), page: `${full}: ${kind.toLowerCase()}` }); } catch { err.textContent = "That didn’t go through. Try again in a moment."; return; } finally { b.disabled = false; } $("#ad").textContent = EVENT.draft ? "This is a draft, so nothing was sent." : "We’ll reply by email."; af.reset(); af.hidden = true; $("#askDone").hidden = false; $("#askDone h2").focus(); });
-const hot = window.claude?.hot, keep = ["t-first", "t-last", "t-email", "t-site", "k-co", "a-first", "a-email", "a-site"];
-hot?.snapshot?.(() => ({ v: keep.map((i) => $("#" + i).value), seats })); hot?.ready?.((d) => { d?.v?.forEach((v, i) => { if (v) $("#" + keep[i]).value = v; }); if (d?.seats) setSeats(d.seats); drawTicket(); drawKit(); });
+const hot = window.claude?.hot, keep = ["t-first", "t-last", "t-site", "k-co", "a-first", "a-email", "a-site"];
+hot?.snapshot?.(() => ({ v: keep.map((i) => $("#" + i).value) })); hot?.ready?.((d) => { d?.v?.forEach((v, i) => { if (v) $("#" + keep[i]).value = v; }); drawTicket(); drawKit(); });
 
 drawTabs(); setName(); lay(); $("#s1").classList.add("in");
 Promise.all([document.fonts.load(`600 100px ${F}`), ...["night-sky-2.jpg", "night-land-2.webp", "dawn-sky-2.jpg", "dawn-land-2.webp"].map(load)]).then(() => { lay(); drawTicket(); drawKit(); });
